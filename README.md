@@ -339,6 +339,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Built with ❤️ for blockchain security**
+**Built for blockchain security**
 
 *Securing the decentralized future, one transaction at a time.*
