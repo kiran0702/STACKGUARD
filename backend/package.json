@@ -1,0 +1,37 @@
+{
+  "name": "stackguard-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "blockchain",
+    "security",
+    "bitcoin",
+    "monitoring",
+    "stackguard"
+  ],
+  "author": "StackGuard Team",
+  "license": "MIT",
+  "description": "StackGuard Backend - Real-time blockchain security monitoring with AI threat analysis",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "socket.io": "^4.7.4",
+    "ws": "^8.14.2",
+    "node-fetch": "^3.3.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
